@@ -5,7 +5,7 @@ This extension forked from [Foam](https://github.com/foambubble/foam), only enab
 - Wiki Link Completion to Markdown Link, for example, if there is file `/content/a.md`, when you type `[[a`, type enter, then the link will be `[A Title](/content/a.md)`
 - Create Note from Foam Template
 
-Configuretion:
+Configuration:
 
 - `foamLite.internalLink.enableRelativeLink`: Enable relative link in Foam Lite, default is `true`, you can set it to `false` to use absolute link.
 - `foamLite.internalLink.absoluteLinkPrefix`: The prefix of absolute link, default is `/`, you can set it to ``, or other.
